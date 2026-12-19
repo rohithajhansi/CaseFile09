@@ -55,7 +55,11 @@ func show_current_line() -> void:
     if not is_dialogue_active:
         return
 
-    var current_line: Dictionary =dialogue_lines[current_line_index]
+    if current_line_index >= dialogue_lines.size():
+        end_dialogue()
+        return
+
+    var current_line: Dictionary = dialogue_lines[current_line_index]
 
     var speaker: String = current_line["speaker"]
     var text: String = current_line["text"]
