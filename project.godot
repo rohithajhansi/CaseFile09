@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 GameManager="*uid://dnvch2nygptlt"
 DialogueManager="*uid://cbneepnvxv5ge"
 SceneManager="*uid://du6pb5iriby41"
+InteractionManager="*uid://7onmue5ij3mp"
 
 [display]
 
