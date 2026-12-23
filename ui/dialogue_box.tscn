@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dxhan1ngoqxp1"]
+
+[ext_resource type="Script" uid="uid://b2row4203m2yg" path="res://scripts/dialogue/dialogue_box.gd" id="1_2ix3t"]
+
+[node name="dialogue_box" type="Control" unique_id=1411278015]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2ix3t")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1561285689]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -39.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="main_layout" type="HBoxContainer" parent="PanelContainer" unique_id=1243347947]
+layout_mode = 2
+
+[node name="character_portrait" type="TextureRect" parent="PanelContainer/main_layout" unique_id=423559947]
+layout_mode = 2
+expand_mode = 1
+
+[node name="dialogue_content" type="VBoxContainer" parent="PanelContainer/main_layout" unique_id=1741305509]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="character_name" type="Label" parent="PanelContainer/main_layout/dialogue_content" unique_id=1374698419]
+layout_mode = 2
+text = "Detective"
+
+[node name="dialogue_text" type="RichTextLabel" parent="PanelContainer/main_layout/dialogue_content" unique_id=674118483]
+layout_mode = 2
+text = "Dialogue will apear here"
+fit_content = true
+
+[node name="next_button" type="Button" parent="PanelContainer/main_layout/dialogue_content" unique_id=190953020]
+layout_mode = 2
+text = "Continue"
