@@ -25,8 +25,10 @@ grow_vertical = 0
 layout_mode = 2
 
 [node name="character_portrait" type="TextureRect" parent="PanelContainer/main_layout" unique_id=423559947]
+custom_minimum_size = Vector2(120, 120)
 layout_mode = 2
 expand_mode = 1
+stretch_mode = 5
 
 [node name="dialogue_content" type="VBoxContainer" parent="PanelContainer/main_layout" unique_id=1741305509]
 layout_mode = 2
